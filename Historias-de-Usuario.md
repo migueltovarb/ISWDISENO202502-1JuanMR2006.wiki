@@ -1,63 +1,63 @@
 # Historias de Usuario
 
 ## HU001 - Iniciar Sesión
-<img width="766" height="654" alt="image" src="https://github.com/user-attachments/assets/a1390c31-4059-46cd-9233-8851dbd42c2f" />
+<img width="759" height="602" alt="image" src="https://github.com/user-attachments/assets/2379fe06-4a52-48a3-b44d-66eecdb0d98d" />
 
 ## HU002 - Cerrar Sesión
-<img width="766" height="538" alt="image" src="https://github.com/user-attachments/assets/35968b90-1ee6-4d51-86c5-8bd1169618e2" />
+<img width="755" height="490" alt="image" src="https://github.com/user-attachments/assets/f0e71fea-188f-44d9-986e-7bda1e7cd3e3" />
 
 ## HU003 - Crear Usuarioesión
-<img width="764" height="707" alt="image" src="https://github.com/user-attachments/assets/24a0abdb-b906-44f8-bff3-e68c3bf3d2d2" />
+<img width="753" height="653" alt="image" src="https://github.com/user-attachments/assets/3a279559-bd89-4f49-ae4a-09c29e913066" />
 
 ## HU004 - Editar Usuario
-<img width="764" height="597" alt="image" src="https://github.com/user-attachments/assets/eaa8c488-3ecf-4308-8737-e4b70af0e8ec" />
+<img width="757" height="545" alt="image" src="https://github.com/user-attachments/assets/890d92e0-da50-4d6a-9628-50087f54c068" />
 
 ## HU005 - Eliminar Usuario
-<img width="764" height="567" alt="image" src="https://github.com/user-attachments/assets/6f1e680a-585e-4fab-8e21-e2e79293520a" />
+<img width="755" height="518" alt="image" src="https://github.com/user-attachments/assets/2cde4889-c932-466f-84a9-3d1701e40cb9" />
 
 ## HU006 - Crear Taller
-<img width="759" height="677" alt="image" src="https://github.com/user-attachments/assets/576f5b44-7ad8-464f-81e2-a38f9c14ef10" />
+<img width="753" height="625" alt="image" src="https://github.com/user-attachments/assets/369790fa-ce81-40d7-9e3f-d5b653f8d797" />
 
 ## HU007 - Editar Taller (Administrador)
-<img width="760" height="623" alt="image" src="https://github.com/user-attachments/assets/6e74b365-921a-400c-a2f2-735b14d111ab" />
+<img width="754" height="572" alt="image" src="https://github.com/user-attachments/assets/9e5b720e-094f-4c49-b3db-7a4074c6afe7" />
 
 ## HU008 - Editar Taller (Instructor)
-<img width="760" height="703" alt="image" src="https://github.com/user-attachments/assets/d21a6056-f9dc-46f5-abfc-96b660f004a4" />
+<img width="754" height="654" alt="image" src="https://github.com/user-attachments/assets/025d8baa-365a-4964-a2ed-7f77bc182db4" />
 
 ## HU009 - Eliminar Taller
-<img width="760" height="623" alt="image" src="https://github.com/user-attachments/assets/212d6fe1-6db4-4313-8ef6-247e156ad7f8" />
+<img width="753" height="572" alt="image" src="https://github.com/user-attachments/assets/f827fb67-4e44-4dbd-94ea-05c188e899ba" />
 
 ## HU010 - Ver Catálogo de Talleres
-<img width="761" height="569" alt="image" src="https://github.com/user-attachments/assets/f6a59db5-725b-4c35-adc9-0f221fe02500" />
+<img width="755" height="518" alt="image" src="https://github.com/user-attachments/assets/dc74796f-646e-4be4-a663-c413a9419bdf" />
 
 ## HU011 - Ver Talleres Asignados
-<img width="762" height="541" alt="image" src="https://github.com/user-attachments/assets/3e186c5e-d819-4955-bf66-db5f92ccb13c" />
+<img width="755" height="493" alt="image" src="https://github.com/user-attachments/assets/dd7c4292-6af9-43d8-a15b-40abef4dda36" />
 
 ## HU012 - Asignar Instructor a Taller
-<img width="759" height="622" alt="image" src="https://github.com/user-attachments/assets/94b091ab-2242-4ed6-876c-15b4cc740b41" />
+<img width="755" height="572" alt="image" src="https://github.com/user-attachments/assets/dd849966-8c49-4acd-a07c-f55edac556cd" />
 
 ## HU013 - Inscribirse en Taller
-<img width="759" height="621" alt="image" src="https://github.com/user-attachments/assets/d7cf2e47-b11f-4f19-a122-7cab12218404" />
+<img width="754" height="572" alt="image" src="https://github.com/user-attachments/assets/17f61ebc-f1bf-4dd1-b39d-956406ef0b6a" />
 
 ## HU014 - Cancelar Inscripción
-<img width="760" height="538" alt="image" src="https://github.com/user-attachments/assets/02b1b592-5ac0-47fc-ab0f-83b45169a067" />
+<img width="754" height="490" alt="image" src="https://github.com/user-attachments/assets/02b3e3fb-dd21-4ac5-8d01-d58cd7a8f2d0" />
 
 ## HU015 - Ver Mis Talleres Inscritos
-<img width="759" height="564" alt="image" src="https://github.com/user-attachments/assets/7ac33473-e1f9-4d3e-9c8f-77e7acd6fc08" />
+<img width="753" height="517" alt="image" src="https://github.com/user-attachments/assets/059606ce-c954-4548-a0cc-da788eaafb8e" />
 
 ## HU016 - Ver Estudiantes Inscritos
-<img width="759" height="568" alt="image" src="https://github.com/user-attachments/assets/669d2c09-bed7-45e6-994c-e1f65c2de247" />
+<img width="753" height="518" alt="image" src="https://github.com/user-attachments/assets/8d3d45ea-6ce1-43b2-8a91-9bc07b8878dc" />
 
 ## HU017 - Subir Contenido Multimedia
-<img width="758" height="704" alt="image" src="https://github.com/user-attachments/assets/9fd0a474-a193-4b56-abeb-b6800353e0c3" />
+<img width="756" height="653" alt="image" src="https://github.com/user-attachments/assets/d1c2689f-2cc1-41bd-b26c-0942b0390f2c" />
 
 ## HU018 - Editar Contenido Multimedia
-<img width="762" height="543" alt="image" src="https://github.com/user-attachments/assets/2174e86b-0bec-465d-8c21-93019d13c227" />
+<img width="754" height="490" alt="image" src="https://github.com/user-attachments/assets/1e801d4f-12d3-4492-af9a-81178d1b62cf" />
 
 ## HU019 - Eliminar Contenido Multimedia
-<img width="761" height="570" alt="image" src="https://github.com/user-attachments/assets/e0e085d0-e1dd-4362-9da4-402c19a7755b" />
+<img width="750" height="516" alt="image" src="https://github.com/user-attachments/assets/d4a962e7-bc1c-42e2-bee8-5906f906c6f5" />
 
 ## HU020 - Ver Contenido Multimedia del Taller
-<img width="763" height="653" alt="image" src="https://github.com/user-attachments/assets/d86a5bbb-0551-4aa6-89cf-78e5c8f79052" />
+<img width="755" height="596" alt="image" src="https://github.com/user-attachments/assets/655a2669-8b47-4197-aad4-35043c2f399a" />
 
  
