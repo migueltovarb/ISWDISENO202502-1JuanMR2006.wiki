@@ -1,5 +1,5 @@
 Requerimientos Funcionales
-## Módulo 1: Autenticación y Control de Acceso
+Módulo 1: Autenticación y Control de Acceso
 ### RQF-001: Autenticación de Usuarios
 
 ### 1. El sistema debe permitir el inicio de sesión mediante usuario y contraseña
@@ -61,36 +61,36 @@ Requerimientos Funcionales
 
 ### RQF-008: Edición de Talleres (Administrador)
 
-### El sistema debe permitir al administrador editar cualquier taller
-### El sistema debe permitir modificar: nombre, duración, fecha inicio, fecha fin, cupo
-### El sistema debe aplicar las mismas validaciones de la creación
-### El sistema debe mantener historial de cambios realizados
+### 1El sistema debe permitir al administrador editar cualquier taller
+### 2El sistema debe permitir modificar: nombre, duración, fecha inicio, fecha fin, cupo
+### 3El sistema debe aplicar las mismas validaciones de la creación
+### 4El sistema debe mantener historial de cambios realizados
 
 ### RQF-009: Edición de Talleres (Instructor)
 
-### El sistema debe permitir al instructor editar solo talleres asignados a él
-### El sistema debe permitir modificar: nombre, duración, fecha inicio, fecha fin, cupo
-### El sistema debe impedir reducir cupo por debajo del número actual de inscritos
-### El sistema debe registrar quién y cuándo realizó la modificación
+### 1El sistema debe permitir al instructor editar solo talleres asignados a él
+### 2El sistema debe permitir modificar: nombre, duración, fecha inicio, fecha fin, cupo
+### 3El sistema debe impedir reducir cupo por debajo del número actual de inscritos
+### 4El sistema debe registrar quién y cuándo realizó la modificación
 
 ### RQF-010: Eliminación de Talleres
 
-### El sistema debe permitir al administrador eliminar talleres
-### El sistema debe solicitar confirmación antes de eliminar
-### El sistema debe impedir eliminar talleres con inscripciones activas
-### El sistema debe realizar eliminación lógica (marcar como inactivo)
+### 1El sistema debe permitir al administrador eliminar talleres
+### 2El sistema debe solicitar confirmación antes de eliminar
+### 3El sistema debe impedir eliminar talleres con inscripciones activas
+### 4El sistema debe realizar eliminación lógica (marcar como inactivo)
 
 ### RQF-011: Consulta de Catálogo de Talleres
 
-### El sistema debe mostrar a estudiantes lista de talleres activos
-### El sistema debe mostrar: nombre, duración, fecha inicio, fecha fin, cupos disponibles
-### El sistema debe permitir filtrar por nombre o fecha
-### El sistema debe indicar si hay cupos disponibles
-### El sistema debe ocultar talleres eliminados o inactivos
+### 1El sistema debe mostrar a estudiantes lista de talleres activos
+### 2El sistema debe mostrar: nombre, duración, fecha inicio, fecha fin, cupos disponibles
+### 3El sistema debe permitir filtrar por nombre o fecha
+### 4El sistema debe indicar si hay cupos disponibles
+### 5El sistema debe ocultar talleres eliminados o inactivos
 
 ### RQF-012: Consulta de Talleres Asignados
 
-### El sistema debe mostrar al instructor solo talleres donde está asignado
+### 1El sistema debe mostrar al instructor solo talleres donde está asignado
 ### El sistema debe mostrar: nombre, duración, fechas, cupo, inscritos actuales
 ### El sistema debe permitir filtrar por fecha o estado
 ### El sistema debe proporcionar acceso rápido a gestión de contenido
