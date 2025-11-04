@@ -2,12 +2,12 @@ Requerimientos Funcionales
 Módulo 1: Autenticación y Control de Acceso
 ### RQF-001: Autenticación de Usuarios
 
-### 1. El sistema debe permitir el inicio de sesión mediante usuario y contraseña
-### 2. El sistema debe validar las credenciales contra la base de datos
-### 3. El sistema debe identificar el rol del usuario (Administrador/Instructor/Estudiante)
-### 4. El sistema debe redirigir al usuario al dashboard correspondiente según su rol
-### 5. El sistema debe mostrar mensaje de error si las credenciales son incorrectas
-### 6. El sistema debe bloquear temporalmente la cuenta después de 3 intentos fallidos
+ 1. El sistema debe permitir el inicio de sesión mediante usuario y contraseña
+ 2. El sistema debe validar las credenciales contra la base de datos
+ 3. El sistema debe identificar el rol del usuario (Administrador/Instructor/Estudiante)
+ 4. El sistema debe redirigir al usuario al dashboard correspondiente según su rol
+ 5. El sistema debe mostrar mensaje de error si las credenciales son incorrectas
+ 6. El sistema debe bloquear temporalmente la cuenta después de 3 intentos fallidos
 
 ### RQF-002: Cierre de Sesión
 
