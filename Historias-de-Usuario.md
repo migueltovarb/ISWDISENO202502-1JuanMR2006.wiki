@@ -1,6 +1,6 @@
 # Historias de Usuario
 
-## HU001 - Iniciar Sesión
+## HU001 - Registro de Usuario
 <img width="759" height="602" alt="image" src="https://github.com/user-attachments/assets/2379fe06-4a52-48a3-b44d-66eecdb0d98d" />
 
 ## HU002 - Cerrar Sesión
