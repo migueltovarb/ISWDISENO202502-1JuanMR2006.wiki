@@ -1,63 +1,79 @@
 # Historias de Usuario
 
 ## HU001 - Registro de Usuario
-<img width="833" height="632" alt="image" src="https://github.com/user-attachments/assets/ab6695b8-2456-4d15-a044-9048c35b1f1c" />
+<img width="831" height="568" alt="image" src="https://github.com/user-attachments/assets/602af28d-1214-411a-b309-52548e95a612" />
 
 ## HU002 - Inicio de Sesión
-<img width="837" height="598" alt="image" src="https://github.com/user-attachments/assets/5964364d-b2db-4305-a591-d8a01f02cc74" />
+<img width="835" height="534" alt="image" src="https://github.com/user-attachments/assets/82c04016-a2a4-4b84-bb18-1300c2aae21b" />
 
 ## HU003 - Crear Usuario (Admnistrador)
-<img width="838" height="599" alt="image" src="https://github.com/user-attachments/assets/9c9b5512-74bd-4d13-a34a-1832b27389e6" />
+<img width="824" height="534" alt="image" src="https://github.com/user-attachments/assets/65f268d9-6eb4-44e9-b88c-48f036487bfb" />
 
 ## HU004 - Listar Usuarios (Administrador)
-<img width="834" height="509" alt="image" src="https://github.com/user-attachments/assets/0a0dfb8c-d290-42a6-8075-b74824480218" />
+<img width="830" height="442" alt="image" src="https://github.com/user-attachments/assets/3d210016-6b0e-4d77-827d-8994aa94faa9" />
 
 ## HU005 - Editar Usuario (Administrador)
-<img width="837" height="531" alt="image" src="https://github.com/user-attachments/assets/dd1953aa-8c59-4628-ad9e-b067b2a81a21" />
+<img width="832" height="462" alt="image" src="https://github.com/user-attachments/assets/8689dd78-d131-48cb-b691-a4fe126818bf" />
 
 ## HU006 - Eliminar Usuario (Administrador)
-<img width="753" height="625" alt="image" src="https://github.com/user-attachments/assets/369790fa-ce81-40d7-9e3f-d5b653f8d797" />
+<img width="831" height="441" alt="image" src="https://github.com/user-attachments/assets/277cbf8a-8e61-4ab1-82ec-3141b8120de3" />
 
-## HU007 - Editar Taller (Administrador)
-<img width="754" height="572" alt="image" src="https://github.com/user-attachments/assets/9e5b720e-094f-4c49-b3db-7a4074c6afe7" />
+## HU007 - Crear Taller (Administrador)
+<img width="830" height="553" alt="image" src="https://github.com/user-attachments/assets/618467d0-8233-4824-83e1-e26bc5b448f5" />
 
-## HU008 - Editar Taller (Instructor)
-<img width="754" height="654" alt="image" src="https://github.com/user-attachments/assets/025d8baa-365a-4964-a2ed-7f77bc182db4" />
+## HU008 - Listar Talleres
+<img width="830" height="509" alt="image" src="https://github.com/user-attachments/assets/5057136c-170b-406f-bbc2-5d533a7a5b97" />
 
-## HU009 - Eliminar Taller
-<img width="753" height="572" alt="image" src="https://github.com/user-attachments/assets/f827fb67-4e44-4dbd-94ea-05c188e899ba" />
+## HU009 - Ver Detalle de Taller
+<img width="832" height="435" alt="image" src="https://github.com/user-attachments/assets/b3f46f3e-6f46-4187-96f0-26f1d2e35d7d" />
 
-## HU010 - Ver Catálogo de Talleres
-<img width="755" height="518" alt="image" src="https://github.com/user-attachments/assets/dc74796f-646e-4be4-a663-c413a9419bdf" />
+## HU010 - Editar Taller (Administrador)
+<img width="830" height="502" alt="image" src="https://github.com/user-attachments/assets/fd5a051f-ce05-439d-b515-78c4113eedca" />
 
-## HU011 - Ver Talleres Asignados
-<img width="755" height="493" alt="image" src="https://github.com/user-attachments/assets/dd7c4292-6af9-43d8-a15b-40abef4dda36" />
+## HU011 - Editar Taller (Instructor)
+<img width="827" height="466" alt="image" src="https://github.com/user-attachments/assets/0866ee28-d254-4a0b-8f11-965fa8bd768e" />
 
-## HU012 - Asignar Instructor a Taller
-<img width="755" height="572" alt="image" src="https://github.com/user-attachments/assets/dd849966-8c49-4acd-a07c-f55edac556cd" />
+## HU012 - Eliminar Taller (Administrador)
+<img width="827" height="442" alt="image" src="https://github.com/user-attachments/assets/156c513b-d7fe-4e81-b418-017d1819e8f8" />
 
-## HU013 - Inscribirse en Taller
-<img width="754" height="572" alt="image" src="https://github.com/user-attachments/assets/17f61ebc-f1bf-4dd1-b39d-956406ef0b6a" />
+## HU013 - Asignar Instructor a Taller (Administrador)
+<img width="826" height="480" alt="image" src="https://github.com/user-attachments/assets/6be7e835-8343-4a4c-b656-4847b8c564e3" />
 
-## HU014 - Cancelar Inscripción
-<img width="754" height="490" alt="image" src="https://github.com/user-attachments/assets/02b3e3fb-dd21-4ac5-8d01-d58cd7a8f2d0" />
+## HU014 - Inscribirse a Taller (Estudiante)
+<img width="830" height="544" alt="image" src="https://github.com/user-attachments/assets/68883e8b-f487-446a-ac8f-1374fc6aee52" />
 
-## HU015 - Ver Mis Talleres Inscritos
-<img width="753" height="517" alt="image" src="https://github.com/user-attachments/assets/059606ce-c954-4548-a0cc-da788eaafb8e" />
+## HU015 - Ver Mis Inscripciones (Estudiante)
+<img width="826" height="463" alt="image" src="https://github.com/user-attachments/assets/77b999a7-a7f0-4bf1-a389-55ba711ab825" />
 
-## HU016 - Ver Estudiantes Inscritos
-<img width="753" height="518" alt="image" src="https://github.com/user-attachments/assets/8d3d45ea-6ce1-43b2-8a91-9bc07b8878dc" />
+## HU016 - Cancelar Inscripción (Estudiante)
+<img width="836" height="446" alt="image" src="https://github.com/user-attachments/assets/2c08f8f2-7f83-4652-b056-7c858498abd8" />
 
-## HU017 - Subir Contenido Multimedia
-<img width="756" height="653" alt="image" src="https://github.com/user-attachments/assets/d1c2689f-2cc1-41bd-b26c-0942b0390f2c" />
+## HU017 - Ver Estudiantes Inscritos (Instructor)
+<img width="829" height="467" alt="image" src="https://github.com/user-attachments/assets/27259afe-e502-4e02-b4d1-e89a8fa315ea" />
 
-## HU018 - Editar Contenido Multimedia
-<img width="754" height="490" alt="image" src="https://github.com/user-attachments/assets/1e801d4f-12d3-4492-af9a-81178d1b62cf" />
+## HU018 - Registrar Pago
+.
 
-## HU019 - Eliminar Contenido Multimedia
-<img width="750" height="516" alt="image" src="https://github.com/user-attachments/assets/d4a962e7-bc1c-42e2-bee8-5906f906c6f5" />
+## HU019 - Ver Pagos (Administrador)
+.
 
-## HU020 - Ver Contenido Multimedia del Taller
-<img width="755" height="596" alt="image" src="https://github.com/user-attachments/assets/655a2669-8b47-4197-aad4-35043c2f399a" />
+## HU020 - Subir Material (Instructor)
+.
+
+## HU021 - Ver Materiales (Estudiante)
+.
+
+## HU022 - Eliminar Material (Instructor)
+.
+
+## HU023 - Generar Certificado (Administrador)
+.
+
+## HU024 - Descargar Certificado (Estudiante)
+.
+
+## HU025 - Validar Certificado (Público)
+
+
 
  
