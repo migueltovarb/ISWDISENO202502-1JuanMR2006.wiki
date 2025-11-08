@@ -1,21 +1,21 @@
 # Historias de Usuario
 
 ## HU001 - Registro de Usuario
-<img width="759" height="602" alt="image" src="https://github.com/user-attachments/assets/2379fe06-4a52-48a3-b44d-66eecdb0d98d" />
+<img width="833" height="632" alt="image" src="https://github.com/user-attachments/assets/ab6695b8-2456-4d15-a044-9048c35b1f1c" />
 
-## HU002 - Cerrar Sesión
-<img width="755" height="490" alt="image" src="https://github.com/user-attachments/assets/f0e71fea-188f-44d9-986e-7bda1e7cd3e3" />
+## HU002 - Inicio de Sesión
+<img width="837" height="598" alt="image" src="https://github.com/user-attachments/assets/5964364d-b2db-4305-a591-d8a01f02cc74" />
 
-## HU003 - Crear Usuarioesión
-<img width="753" height="653" alt="image" src="https://github.com/user-attachments/assets/3a279559-bd89-4f49-ae4a-09c29e913066" />
+## HU003 - Crear Usuario (Admnistrador)
+<img width="838" height="599" alt="image" src="https://github.com/user-attachments/assets/9c9b5512-74bd-4d13-a34a-1832b27389e6" />
 
-## HU004 - Editar Usuario
-<img width="757" height="545" alt="image" src="https://github.com/user-attachments/assets/890d92e0-da50-4d6a-9628-50087f54c068" />
+## HU004 - Listar Usuarios (Administrador)
+<img width="834" height="509" alt="image" src="https://github.com/user-attachments/assets/0a0dfb8c-d290-42a6-8075-b74824480218" />
 
-## HU005 - Eliminar Usuario
-<img width="755" height="518" alt="image" src="https://github.com/user-attachments/assets/2cde4889-c932-466f-84a9-3d1701e40cb9" />
+## HU005 - Editar Usuario (Administrador)
+<img width="837" height="531" alt="image" src="https://github.com/user-attachments/assets/dd1953aa-8c59-4628-ad9e-b067b2a81a21" />
 
-## HU006 - Crear Taller
+## HU006 - Eliminar Usuario (Administrador)
 <img width="753" height="625" alt="image" src="https://github.com/user-attachments/assets/369790fa-ce81-40d7-9e3f-d5b653f8d797" />
 
 ## HU007 - Editar Taller (Administrador)
