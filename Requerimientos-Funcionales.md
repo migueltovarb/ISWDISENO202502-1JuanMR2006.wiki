@@ -1,164 +1,156 @@
-Requerimientos Funcionales
-## Módulo 1: Autenticación y Control de Acceso
-### RQF-001: Autenticación de Usuarios
+# REQUERIMIENTOS FUNCIONALES (RQF)
+## MÓDULO 1: AUTENTICACIÓN Y USUARIOS
+## RQF-001: Registro de Usuarios
 
- 1. El sistema debe permitir el inicio de sesión mediante usuario y contraseña
- 2. El sistema debe validar las credenciales contra la base de datos
- 3. El sistema debe identificar el rol del usuario (Administrador/Instructor/Estudiante)
- 4. El sistema debe redirigir al usuario al dashboard correspondiente según su rol
- 5. El sistema debe mostrar mensaje de error si las credenciales son incorrectas
- 6. El sistema debe bloquear temporalmente la cuenta después de 3 intentos fallidos
+El sistema debe permitir registrar nuevos usuarios
+Debe solicitar: nombre, correo, contraseña y rol (Administrador/Instructor/Estudiante)
+El correo debe ser único
+La contraseña debe tener mínimo 6 caracteres
 
-### RQF-002: Cierre de Sesión
+## RQF-002: Inicio de Sesión
 
- 1. El sistema debe permitir cerrar sesión desde cualquier pantalla
- 2. El sistema debe eliminar la sesión activa al cerrar
- 3. El sistema debe redirigir a la pantalla de inicio de sesión
- 4. El sistema debe impedir acceso mediante botón "atrás" después del cierre
+El sistema debe validar usuario y contraseña
+Debe identificar el rol del usuario
+Debe bloquear cuenta después de 3 intentos fallidos
 
-### RQF-003: Control de Acceso Basado en Roles
+## RQF-003: Gestión de Usuarios (Administrador)
 
- 1. El sistema debe implementar control de permisos según el rol del usuario
- 2. El sistema debe permitir a Administradores acceso total a todas las funcionalidades
- 3. El sistema debe permitir a Instructores solo subir/editar contenido de talleres asignados
- 4. El sistema debe permitir a Estudiantes solo ver contenidos de talleres inscritos
- 5. El sistema debe denegar acceso a funcionalidades no permitidas según el rol
+El administrador debe poder crear, editar y eliminar usuarios
+El administrador debe poder ver lista de todos los usuarios
+No se puede eliminar un usuario con talleres activos
 
 
-## Módulo 2: Gestión de Usuarios
-### RQF-004: Creación de Usuarios
+## MÓDULO 2: GESTIÓN DE TALLERES
+## RQF-004: Crear Taller (Administrador)
 
- 1. El sistema debe permitir al administrador crear nuevos usuarios
- 2. El sistema debe solicitar: nombre, usuario, contraseña, correo, rol
- 3. El sistema debe validar que el usuario sea único en el sistema
- 4. El sistema debe validar que el correo sea único y tenga formato válido
- 5. El sistema debe permitir asignar rol: Instructor o Estudiante
- 6. El sistema debe generar un identificador único para cada usuario
+Debe solicitar: nombre, descripción, duración, fecha inicio, fecha fin, cupo máximo, precio, modalidad (presencial/virtual)
+La fecha fin debe ser posterior a fecha inicio
+El cupo debe ser mayor a 0
 
-### RQF-005: Edición de Usuarios
+## RQF-005: Editar Taller
 
- 1. El sistema debe permitir al administrador modificar datos de usuarios existentes
- 2. El sistema debe permitir cambiar: nombre, correo, contraseña, estado
- 3. El sistema debe validar unicidad de usuario y correo al editar
- 4. El sistema debe mantener registro de modificaciones
+El administrador puede editar cualquier taller
+El instructor solo puede editar descripción del taller asignado
+No se puede reducir el cupo si ya hay inscritos
 
-### RQF-006: Eliminación de Usuarios
+## RQF-006: Ver Talleres
 
- 1. El sistema debe permitir al administrador desactivar usuarios
- 2. El sistema debe realizar eliminación lógica (marcar como inactivo)
- 3. El sistema debe permitir reactivar usuarios desactivados
+Los estudiantes ven todos los talleres disponibles
+Los instructores ven solo sus talleres asignados
+Debe mostrar: nombre, fechas, cupos disponibles, precio
 
+## RQF-007: Eliminar Taller (Administrador)
 
-## Módulo 3: Gestión de Talleres
-### RQF-007: Creación de Talleres
-
- 1. El sistema debe permitir al administrador crear nuevos talleres
- 2. El sistema debe solicitar: nombre, duración, fecha inicio, fecha fin, cupo
- 3. El sistema debe validar que todos los campos sean obligatorios
- 4. El sistema debe validar que fecha fin sea posterior a fecha inicio
- 5. El sistema debe validar que el cupo sea número entero mayor a cero
- 6. El sistema debe generar identificador único para cada taller
-
-### RQF-008: Edición de Talleres (Administrador)
-
- 1. El sistema debe permitir al administrador editar cualquier taller
- 2. El sistema debe permitir modificar: nombre, duración, fecha inicio, fecha fin, cupo
- 3. El sistema debe aplicar las mismas validaciones de la creación
- 4. El sistema debe mantener historial de cambios realizados
-
-### RQF-009: Edición de Talleres (Instructor)
-
- 1. El sistema debe permitir al instructor editar solo talleres asignados a él
- 2. El sistema debe permitir modificar: nombre, duración, fecha inicio, fecha fin, cupo
- 3- El sistema debe impedir reducir cupo por debajo del número actual de inscritos
- 4. El sistema debe registrar quién y cuándo realizó la modificación
-
-### RQF-010: Eliminación de Talleres
-
- 1. El sistema debe permitir al administrador eliminar talleres
- 2. El sistema debe solicitar confirmación antes de eliminar
- 3. El sistema debe impedir eliminar talleres con inscripciones activas
- 4. El sistema debe realizar eliminación lógica (marcar como inactivo)
-
-### RQF-011: Consulta de Catálogo de Talleres
-
- 1. El sistema debe mostrar a estudiantes lista de talleres activos
- 2. El sistema debe mostrar: nombre, duración, fecha inicio, fecha fin, cupos disponibles
- 3. El sistema debe permitir filtrar por nombre o fecha
- 4. El sistema debe indicar si hay cupos disponibles
- 5. El sistema debe ocultar talleres eliminados o inactivos
-
-### RQF-012: Consulta de Talleres Asignados
-
- 1. El sistema debe mostrar al instructor solo talleres donde está asignado
- 2. El sistema debe mostrar: nombre, duración, fechas, cupo, inscritos actuales
- 3. El sistema debe permitir filtrar por fecha o estado
- 4. El sistema debe proporcionar acceso rápido a gestión de contenido
+Solo se puede eliminar si no tiene inscripciones
+Se realiza eliminación lógica (marcar como inactivo)
 
 
-## Módulo 4: Gestión de Asignaciones
-### RQF-013: Asignación de Instructores a Talleres
+## MÓDULO 3: ASIGNACIONES
+## RQF-008: Asignar Instructor a Taller (Administrador)
 
- 1. El sistema debe permitir al administrador asignar instructores a talleres
- 2. El sistema debe validar que el usuario tenga rol de Instructor
- 3. El sistema debe permitir asignar uno o más instructores por taller
- 4. El sistema debe permitir cambiar o reasignar instructores
- 5. El sistema debe registrar fecha de asignación
+El administrador asigna instructores a talleres
+Un taller puede tener uno o más instructores
+Un instructor puede tener varios talleres
 
 
-## Módulo 5: Gestión de Inscripciones
-### RQF-014: Inscripción a Talleres
+## MÓDULO 4: INSCRIPCIONES
+## RQF-009: Inscribirse a Taller (Estudiante)
 
- 1. El sistema debe permitir a estudiantes inscribirse en talleres disponibles
- 2. El sistema debe validar que haya cupo disponible
- 3. El sistema debe impedir inscripción en talleres con fecha de inicio pasada
- 4. El sistema debe reducir automáticamente el cupo disponible
- 5. El sistema debe impedir inscripciones duplicadas del mismo estudiante
- 6. El sistema debe registrar fecha de inscripción
+El estudiante puede inscribirse si hay cupo disponible
+No puede inscribirse dos veces al mismo taller
+El cupo disponible se reduce automáticamente
+Si el taller tiene costo, se crea un registro de pago pendiente
 
-### RQF-015: Cancelación de Inscripciones
+## RQF-010: Cancelar Inscripción (Estudiante)
 
- 1. El sistema debe permitir a estudiantes cancelar inscripciones
- 2. El sistema debe permitir cancelación solo si el taller no ha iniciado
- 3. El sistema debe solicitar confirmación antes de cancelar
- 4. El sistema debe liberar automáticamente el cupo
+Solo se puede cancelar antes de que inicie el taller
+El cupo se libera automáticamente
+Si ya pagó, se puede solicitar reembolso
 
-### RQF-016: Consulta de Talleres Inscritos
+## RQF-011: Ver Inscripciones
 
- 1El sistema debe mostrar a el estudiante la lista de talleres inscritos
- 2El sistema debe mostrar información básica, fechas e instructor
- 3El sistema debe permitir acceso directo al contenido del taller
- 4El sistema debe indicar estado del taller
-
-### RQF-017: Consulta de Estudiantes Inscritos
-
- 1. El sistema debe permitir al instructor ver estudiantes de sus talleres
- 2. El sistema debe mostrar: nombre y correo de cada estudiante
- 3. El sistema debe indicar cupo total, ocupado y disponible
- 4. El sistema debe permitir exportar lista en formato CSV o PDF
+El estudiante ve sus talleres inscritos
+El instructor ve los estudiantes de sus talleres
+Debe mostrar: nombre, correo, fecha de inscripción
 
 
-## Módulo 6: Gestión de Contenido Multimedia
-### RQF-018: Carga de Contenido Multimedia
+## MÓDULO 5: PAGOS
+## RQF-012: Registrar Pago
 
- 1. El sistema debe permitir a instructores subir archivos a talleres asignados
- 2. El sistema debe aceptar formatos: PDF, DOC, DOCX, MP4, MP3, JPG, PNG
- 3. El sistema debe validar tamaño máximo de 50MB por archivo
- 4. El sistema debe mostrar progreso de carga
- 5. El sistema debe permitir agregar título y descripción
- 6. El sistema debe asociar el archivo al taller e instructor
- 7. El sistema debe registrar fecha de carga
+El sistema crea un registro de pago al inscribirse en taller de costo
+Debe guardar: monto, fecha, estado (pendiente/completado)
+Al confirmar pago, se activa la inscripción
 
-### RQF-019: Edición de Contenido Multimedia
+## RQF-013: Ver Pagos (Administrador)
 
- 1. El sistema debe permitir a instructores editar contenido de sus talleres
- 2. El sistema debe permitir cambiar título y descripción
- 3. El sistema debe permitir reemplazar archivo existente
- 4. El sistema debe restringir edición solo a contenido propio del instructor
+El administrador ve todos los pagos del sistema
+Puede filtrar por taller o estudiante
+Puede ver: monto total, pagos pendientes y completados
 
-### RQF-020: Eliminación de Contenido Multimedia
 
- 1. El sistema debe permitir a instructores eliminar contenido de sus talleres
- 2. El sistema debe solicitar confirmación antes de eliminar
- 3. El sistema debe restringir eliminación solo a contenido propio del instructor
- 4. El sistema debe eliminar el archivo del servidor
+## MÓDULO 6: MATERIALES
+## RQF-014: Subir Material (Instructor)
+
+El instructor sube archivos a sus talleres asignados
+Formatos permitidos: PDF, DOC, DOCX, PPT, MP4, ZIP
+Tamaño máximo: 50MB
+Debe agregar título y descripción
+
+## RQF-015: Ver Materiales
+
+Los estudiantes inscritos pueden ver y descargar materiales
+Los instructores ven materiales de sus talleres
+Se organiza por tipo: material previo, durante el taller, complementario
+
+## RQF-016: Eliminar Material (Instructor)
+
+El instructor puede eliminar materiales de sus talleres
+El archivo se elimina del servidor
+
+
+## MÓDULO 7: CERTIFICADOS
+## RQF-017: Generar Certificado (Administrador)
+
+El administrador genera certificados cuando finaliza el taller
+Solo para estudiantes que completaron el taller
+Debe incluir: nombre estudiante, nombre taller, fecha, duración
+Se genera un código único de verificación
+
+## RQF-018: Descargar Certificado (Estudiante)
+
+El estudiante puede descargar sus certificados en PDF
+Ve lista de certificados disponibles
+
+## RQF-019: Validar Certificado (Público)
+
+Cualquier persona puede validar un certificado con el código
+Muestra: nombre estudiante, taller, fecha, estado (válido/inválido)
+
+
+## MÓDULO 8: NOTIFICACIONES
+## RQF-020: Enviar Correos
+
+Enviar correo al registrarse
+Enviar correo al inscribirse a un taller
+Enviar recordatorio 24 horas antes del taller
+Notificar cuando esté disponible el certificado
+
+
+## MÓDULO 9: REPORTES
+## RQF-021: Dashboard (Administrador)
+
+Mostrar total de usuarios, talleres activos, inscripciones del mes
+Mostrar talleres próximos a iniciar
+Mostrar ingresos del mes
+
+## RQF-022: Reporte de Talleres (Administrador)
+
+Lista de talleres con: nombre, inscritos, cupo, ingresos
+Permite filtrar por fecha
+Se puede exportar en CSV
+
+## RQF-023: Reporte de Inscripciones (Administrador)
+
+Total de inscripciones por período
+Inscripciones canceladas
+Se puede exportar en CSV
