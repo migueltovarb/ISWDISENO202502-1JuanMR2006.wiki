@@ -1,2 +1,3 @@
 ## Diagrama de contexto
-<img width="321" height="81" alt="image" src="https://github.com/user-attachments/assets/679265ae-23de-4d00-8549-15378e6a6a89" />
+![DiagramaContexto](https://github.com/user-attachments/assets/c69a1f0e-d419-4d3a-8415-aca613d4281b)
+
