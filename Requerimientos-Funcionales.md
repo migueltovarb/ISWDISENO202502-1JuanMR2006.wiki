@@ -1,6 +1,6 @@
 # REQUERIMIENTOS FUNCIONALES (RQF)
 ## MÓDULO 1: AUTENTICACIÓN Y USUARIOS
-###-001: Registro de Usuarios
+### 001: Registro de Usuarios
 
 El sistema debe permitir registrar nuevos usuarios
 Debe solicitar: nombre, correo, contraseña y rol (Administrador/Instructor/Estudiante)
