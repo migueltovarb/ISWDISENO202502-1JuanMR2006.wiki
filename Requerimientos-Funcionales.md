@@ -1,5 +1,3 @@
-<h1 align="center"> Requerimientos Funcionales</h1>
-
 <table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif; color:#f5f5f5; background-color:#1e1e1e; border:1px solid #444;">
   <thead style="background-color:#2d2d2d; text-align:left;">
     <tr>
