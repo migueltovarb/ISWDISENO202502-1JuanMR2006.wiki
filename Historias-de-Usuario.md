@@ -10,7 +10,7 @@
 <h1>Historias de Usuario (HU)</h1>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU001 — Registro de Usuario</h3>
+  <h>HU001 — Registro de Usuario</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
