@@ -40,7 +40,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU002 — Inicio de Sesión</h3>
+  <h>HU002 — Inicio de Sesión</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -69,7 +69,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU003 — Crear Usuario (Administrador)</h3>
+  <h>HU003 — Crear Usuario (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -98,7 +98,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU004 — Listar Usuarios (Administrador)</h3>
+  <h>HU004 — Listar Usuarios (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -127,7 +127,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU005 — Editar Usuario (Administrador)</h3>
+  <h>HU005 — Editar Usuario (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -156,7 +156,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU006 — Eliminar Usuario (Administrador)</h3>
+  <h>HU006 — Eliminar Usuario (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -185,7 +185,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU007 — Crear Taller (Administrador)</h3>
+  <h>HU007 — Crear Taller (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -215,7 +215,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU008 — Listar Talleres</h3>
+  <h>HU008 — Listar Talleres</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -245,7 +245,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU009 — Ver Detalle de Taller</h3>
+  <h>HU009 — Ver Detalle de Taller</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -274,7 +274,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU010 — Editar Taller (Administrador)</h3>
+  <h>HU010 — Editar Taller (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -303,7 +303,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU011 — Editar Taller (Instructor)</h3>
+  <h>HU011 — Editar Taller (Instructor)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -332,7 +332,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU012 — Eliminar Taller (Administrador)</h3>
+  <h>HU012 — Eliminar Taller (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -361,7 +361,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU013 — Asignar Instructor a Taller (Administrador)</h3>
+  <h>HU013 — Asignar Instructor a Taller (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -390,7 +390,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU014 — Inscribirse a Taller (Estudiante)</h3>
+  <h>HU014 — Inscribirse a Taller (Estudiante)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -421,7 +421,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU015 — Ver Mis Inscripciones (Estudiante)</h3>
+  <h>HU015 — Ver Mis Inscripciones (Estudiante)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -449,7 +449,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU016 — Cancelar Inscripción (Estudiante)</h3>
+  <h>HU016 — Cancelar Inscripción (Estudiante)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -478,7 +478,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU017 — Ver Estudiantes Inscritos (Instructor)</h3>
+  <h>HU017 — Ver Estudiantes Inscritos (Instructor)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -506,7 +506,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU018 — Registrar Pago</h3>
+  <h>HU018 — Registrar Pago</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -535,7 +535,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU019 — Ver Pagos (Administrador)</h3>
+  <h>HU019 — Ver Pagos (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -564,7 +564,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU020 — Subir Material (Instructor)</h3>
+  <h>HU020 — Subir Material (Instructor)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -594,7 +594,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU021 — Ver Materiales (Estudiante)</h3>
+  <h>HU021 — Ver Materiales (Estudiante)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -623,7 +623,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU022 — Eliminar Material (Instructor)</h3>
+  <h>HU022 — Eliminar Material (Instructor)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
@@ -652,7 +652,7 @@
 </div>
 
 <div style="border:1px solid #444; margin-bottom:20px; padding:10px;">
-  <h3>HU023 — Generar Certificado (Administrador)</h3>
+  <h>HU023 — Generar Certificado (Administrador)</h>
   <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:20%; font-weight:bold;">Descripción</td>
